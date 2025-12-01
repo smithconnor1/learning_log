@@ -1,0 +1,6 @@
+ll_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3-journal
